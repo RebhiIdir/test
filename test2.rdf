@@ -1,0 +1,165 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/idir/ontologies/2025/11/untitled-ontology-7/"
+     xml:base="http://www.semanticweb.org/idir/ontologies/2025/11/untitled-ontology-7/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:untitled-ontology-7="http://www.semanticweb.org/idir/ontologies/2025/11/untitled-ontology-7#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/idir/ontologies/2025/11/untitled-ontology-7"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/idir/ontologies/2025/11/untitled-ontology-7#bbb -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/idir/ontologies/2025/11/untitled-ontology-7#bbb"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/idir/ontologies/2025/11/untitled-ontology-7#réalise -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/idir/ontologies/2025/11/untitled-ontology-7#réalise">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/idir/ontologies/2025/11/untitled-ontology-7#réalisateur"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/idir/ontologies/2025/11/untitled-ontology-7#film"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/idir/ontologies/2025/11/untitled-ontology-7#Personne -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/idir/ontologies/2025/11/untitled-ontology-7#Personne"/>
+    
+
+
+    <!-- http://www.semanticweb.org/idir/ontologies/2025/11/untitled-ontology-7#acteur -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/idir/ontologies/2025/11/untitled-ontology-7#acteur">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/idir/ontologies/2025/11/untitled-ontology-7#Personne"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/idir/ontologies/2025/11/untitled-ontology-7#musician"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/idir/ontologies/2025/11/untitled-ontology-7#réalisateur"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/idir/ontologies/2025/11/untitled-ontology-7#compositeur -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/idir/ontologies/2025/11/untitled-ontology-7#compositeur">
+        <owl:equivalentClass rdf:resource="http://www.semanticweb.org/idir/ontologies/2025/11/untitled-ontology-7#musician"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/idir/ontologies/2025/11/untitled-ontology-7#Personne"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/idir/ontologies/2025/11/untitled-ontology-7#film -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/idir/ontologies/2025/11/untitled-ontology-7#film">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/idir/ontologies/2025/11/untitled-ontology-7#oeuvre"/>
+        <untitled-ontology-7:bbb></untitled-ontology-7:bbb>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/idir/ontologies/2025/11/untitled-ontology-7#musician -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/idir/ontologies/2025/11/untitled-ontology-7#musician">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/idir/ontologies/2025/11/untitled-ontology-7#Personne"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/idir/ontologies/2025/11/untitled-ontology-7#réalisateur"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/idir/ontologies/2025/11/untitled-ontology-7#oeuvre -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/idir/ontologies/2025/11/untitled-ontology-7#oeuvre"/>
+    
+
+
+    <!-- http://www.semanticweb.org/idir/ontologies/2025/11/untitled-ontology-7#réalisateur -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/idir/ontologies/2025/11/untitled-ontology-7#réalisateur">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/idir/ontologies/2025/11/untitled-ontology-7#Personne"/>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/idir/ontologies/2025/11/untitled-ontology-7#idir -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/idir/ontologies/2025/11/untitled-ontology-7#idir">
+        <rdf:type rdf:resource="http://www.semanticweb.org/idir/ontologies/2025/11/untitled-ontology-7#compositeur"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/idir/ontologies/2025/11/untitled-ontology-7#inception -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/idir/ontologies/2025/11/untitled-ontology-7#inception">
+        <rdf:type rdf:resource="http://www.semanticweb.org/idir/ontologies/2025/11/untitled-ontology-7#film"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/idir/ontologies/2025/11/untitled-ontology-7#json_statham -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/idir/ontologies/2025/11/untitled-ontology-7#json_statham">
+        <rdf:type rdf:resource="http://www.semanticweb.org/idir/ontologies/2025/11/untitled-ontology-7#acteur"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/idir/ontologies/2025/11/untitled-ontology-7#sissi -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/idir/ontologies/2025/11/untitled-ontology-7#sissi">
+        <rdf:type rdf:resource="http://www.semanticweb.org/idir/ontologies/2025/11/untitled-ontology-7#réalisateur"/>
+        <untitled-ontology-7:réalise rdf:resource="http://www.semanticweb.org/idir/ontologies/2025/11/untitled-ontology-7#inception"/>
+    </owl:NamedIndividual>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
